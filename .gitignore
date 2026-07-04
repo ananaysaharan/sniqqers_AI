@@ -1,0 +1,12 @@
+.env
+data/career_os.db
+data/tokens/*.json
+data/tokens/*.pickle
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
